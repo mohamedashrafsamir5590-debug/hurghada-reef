@@ -1,19 +1,10 @@
 <!DOCTYPE html>
-<!--
-  HURGHADA REEF - landing page
-  One file. All CSS inside. Photos in ./img/ (relative paths).
-
-  TO PUBLISH
-  1. Upload index.html and the img folder, side by side, to the same directory.
-  2. Replace every [WHATSAPP LINK] with the operator's wa.me link (4 places).
-  Nothing else on the page is a placeholder.
--->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hurghada Reef — One trip, one day</title>
-<meta name="description" content="Reef, lagoon, beach and dolphins on one boat, in one day, on the Red Sea. Booked and confirmed by the operator.">
+<meta name="description" content="Sea trips from Hurghada. One day on the Red Sea: the reef, the lagoon, the open water. You get on the boat, we handle the rest of the day.">
 <meta property="og:title" content="Hurghada Reef — One trip, one day">
 <meta property="og:description" content="Reef, lagoon, beach and dolphins on one boat, in one day, on the Red Sea.">
 <meta property="og:image" content="img/hero.jpg">
@@ -106,8 +97,29 @@ p{margin:0}
 .hero .inner{position:relative;z-index:2;padding:clamp(92px,16vw,120px) var(--pad) clamp(46px,9vw,92px);width:100%;max-width:var(--maxw);margin:0 auto}
 .hero .kicker{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--cream-70);margin:0 0 18px}
 .hero h1{margin:0 0 18px;text-wrap:balance}
+.hero h1.tight{font-size:clamp(34px,7.6vw,74px);line-height:1.02}
 .hero .ru{font-size:clamp(16px,4.2vw,20px);margin:0 0 26px;color:rgba(243,237,226,.74)}
 .hero .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero .lede{margin:0 0 12px}
+.hero .lede.ru{font-size:clamp(15px,3.8vw,17px);margin:0;max-width:40ch}
+
+/* ---------- preview bar ---------- */
+.preview{position:sticky;top:0;z-index:60;background:var(--cream);color:var(--ink);
+  font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  text-align:center;padding:9px 14px;line-height:1.35}
+
+/* ---------- day at a glance ---------- */
+.glance{background:var(--ink);border-bottom:1px solid var(--line);padding:clamp(24px,5vw,34px) 0}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.g-item{display:flex;flex-direction:column;gap:3px}
+.g-l{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--cream-45)}
+.g-v{font-family:var(--serif);font-size:clamp(17px,2.2vw,21px);line-height:1.25;color:var(--cream)}
+
+/* ---------- story ---------- */
+.story{max-width:64ch}
+.story p{font-size:clamp(17px,2.3vw,19px);line-height:1.72;color:var(--cream-70);margin:0 0 24px}
+.story p.ru{font-size:15px;line-height:1.6;color:var(--cream-45);margin:-12px 0 32px;max-width:56ch}
+.why{background:var(--ink)}
 
 /* ---------- sections ---------- */
 section{position:relative}
@@ -133,10 +145,10 @@ section{position:relative}
 .note .ru{font-size:16px}
 
 /* ---------- gallery ---------- */
-.gallery{background:var(--ink-2)}
+.gallery{background:var(--ink-2);padding-top:clamp(40px,9vw,76px)}
 .grid{display:grid;grid-template-columns:1fr;gap:14px}
 figure{margin:0;position:relative;overflow:hidden;background:#0A1B23}
-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease}
 figure:hover img{transform:scale(1.02)}
 figcaption{
   position:absolute;left:0;right:0;bottom:0;
@@ -219,6 +231,12 @@ footer .fine{font-size:12px;color:var(--cream-45);letter-spacing:.04em}
       linear-gradient(90deg,rgba(8,23,30,.80) 0%,rgba(8,23,30,.55) 34%,rgba(8,23,30,.10) 62%,rgba(8,23,30,0) 78%);
   }
 }
+@media (min-width:640px){
+  .g-grid{grid-template-columns:repeat(3,1fr);gap:20px 28px}
+}
+@media (min-width:1000px){
+  .g-grid{grid-template-columns:repeat(5,1fr)}
+}
 @media (prefers-reduced-motion:reduce){
   *{transition:none !important}
 }
@@ -226,23 +244,37 @@ footer .fine{font-size:12px;color:var(--cream-45);letter-spacing:.04em}
 </head>
 <body>
 
+<div class="preview">PREVIEW &mdash; figures are placeholders pending final confirmation</div>
+
+<section class="hero">
+  <img class="shot" src="img/hero.jpg" alt="A boat anchored over the reef, seen from the air" width="1800" height="1200">
+  <div class="veil"></div>
 <header class="top">
   <img class="logo" src="img/logo-white.png" alt="Hurghada Reef" width="180" height="38">
   <a class="mini" href="[WHATSAPP LINK]">Book on WhatsApp</a>
 </header>
 
-<section class="hero">
-  <img class="shot" src="img/hero.jpg" alt="A boat anchored over the reef, seen from the air" width="1800" height="1200">
-  <div class="veil"></div>
   <div class="inner">
     <p class="kicker">Hurghada &middot; Red Sea</p>
-    <h1>One trip,<br>one day.</h1>
-    <p class="ru">Одна поездка — один день.</p>
-    <p class="lede">Reef, lagoon, beach and dolphins, on the same day, on the same boat.</p>
+    <h1 class="tight">One day. The whole sea. Nothing to arrange.</h1>
+    <p class="ru">Один день. Всё море. Ничего не нужно организовывать.</p>
+    <p class="lede">Sea trips from Hurghada. You get on the boat, we handle the rest of the day.</p>
+    <p class="lede ru">Морские прогулки из Хургады. Вы поднимаетесь на катер, остальное мы берём на себя.</p>
     <div class="actions" style="margin-top:30px">
       <a class="cta" href="[WHATSAPP LINK]">Book on WhatsApp</a>
     </div>
-    <p class="cta-note">The operator confirms your booking and takes payment directly.</p>
+  </div>
+</section>
+
+<section class="glance">
+  <div class="wrap">
+    <div class="g-grid">
+      <div class="g-item"><span class="g-l">Price</span><span class="g-v">&euro;25 per person</span><!-- PLACEHOLDER --></div>
+      <div class="g-item"><span class="g-l">Time</span><span class="g-v">08:00 &ndash; 16:00</span><!-- PLACEHOLDER --></div>
+      <div class="g-item"><span class="g-l">Duration</span><span class="g-v">8 hours</span><!-- PLACEHOLDER --></div>
+      <div class="g-item"><span class="g-l">Guests</span><span class="g-v">up to 12</span><!-- PLACEHOLDER --></div>
+      <div class="g-item"><span class="g-l">Departs</span><span class="g-v">Hurghada Marina</span><!-- PLACEHOLDER --></div>
+    </div>
   </div>
 </section>
 
@@ -250,59 +282,23 @@ footer .fine{font-size:12px;color:var(--cream-45);letter-spacing:.04em}
   <div class="wrap">
     <div class="sec-head">
       <p class="label">What happens</p>
-      <h2>Five things, one day on the water.</h2>
-      <p>Everything below is part of the same trip. You don’t pick one of them.</p>
+      <h2>What your day looks like.</h2>
     </div>
-
-    <div class="step">
-      <span class="n">01</span>
-      <div>
-        <h3>One trip, one day</h3>
-        <p>Reef, lagoon, beach and dolphins, all inside the same day out.</p>
-      </div>
-    </div>
-    <div class="step">
-      <span class="n">02</span>
-      <div>
-        <h3>The reef</h3>
-        <p>Two metres down, on every trip. Close enough to see from the surface, and closer still with a mask.</p>
-      </div>
-    </div>
-    <div class="step">
-      <span class="n">03</span>
-      <div>
-        <h3>The lagoon</h3>
-        <p>Shallow and calm. This is the stop where you get in the water without swimming.</p>
-      </div>
-    </div>
-    <div class="step">
-      <span class="n">04</span>
-      <div>
-        <h3>The beach</h3>
-        <p>Sand, and a stretch of dry land before the boat turns back.</p>
-      </div>
-    </div>
-    <div class="step">
-      <span class="n">05</span>
-      <div>
-        <h3>Dolphins</h3>
-        <p>They are out there. Nobody can promise them, and anyone who does is selling you something.</p>
-      </div>
-    </div>
-
-    <div class="note">
-      <p><strong style="font-weight:500">The wind decides.</strong> The day follows the sea, not a timetable. That is why it starts early.</p>
-      <p class="ru">Ветер решает. День зависит от моря, а не от расписания. Поэтому выход утром.</p>
+    <div class="story">
+      <p>You arrive while the marina is still quiet. Someone finds your name on the list, hands you a mask that fits, and shows you where to put your bag. The engine starts, the boat pulls out, and the city gets smaller behind you.</p>
+      <p class="ru">Вы приезжаете, пока в марине ещё тихо. Кто-то находит ваше имя в списке, даёт маску, которая подходит, и показывает, куда поставить сумку. Заводится двигатель, катер выходит, и город становится меньше позади вас.</p>
+      <p>The first stop is the reef. You sit on the edge, put your face in the water, and the noise of the boat disappears. Below you there is a whole street of fish going about its morning. You will forget to look up.</p>
+      <p class="ru">Первая остановка — риф. Вы садитесь на край, опускаете лицо в воду, и шум катера исчезает. Под вами целая улица рыб занимается своим утром. Вы забудете поднять голову.</p>
+      <p>Then the lagoon: shallow, warm, no waves. Lunch on the deck. People lie down. Someone jumps in again. Nobody reaches for a phone.</p>
+      <p class="ru">Потом лагуна: мелко, тепло, без волн. Обед на палубе. Все ложатся. Кто-то снова прыгает в воду. Никто не тянется к телефону.</p>
+      <p>On the way back the light changes and the water turns copper. You step off with salt in your hair and sand in your shoes, and that night you sleep deeply.</p>
+      <p class="ru">На обратном пути свет меняется, и вода становится медной. Вы сходите с солью в волосах и песком в обуви, и в эту ночь вы спите глубоко.</p>
     </div>
   </div>
 </section>
 
 <section class="sec gallery" id="water">
   <div class="wrap">
-    <div class="sec-head">
-      <p class="label">The water</p>
-      <h2>What the day actually looks like.</h2>
-    </div>
     <div class="grid">
       <figure><img src="img/water-1.jpg" alt="A snorkeller in an orange life jacket swimming over the reef" width="1100" height="825"><figcaption>The reef</figcaption></figure>
       <figure><img src="img/water-2.jpg" alt="Coral wall with orange fish and a school of small fish above it" width="1100" height="825"><figcaption>Two metres down</figcaption></figure>
@@ -314,25 +310,16 @@ footer .fine{font-size:12px;color:var(--cream-45);letter-spacing:.04em}
   </div>
 </section>
 
-<section class="sec who" id="who">
+<section class="sec why" id="why">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">Who it’s for</p>
-      <h2>Three kinds of people get on this boat.</h2>
+      <p class="label">Why people book</p>
+      <h2>Most people don’t book a sea trip because they’re adventurous.</h2>
     </div>
-    <div class="cards">
-      <div class="card">
-        <h3>Families</h3>
-        <p>The lagoon stop is shallow and calm, and nobody has to swim to be part of it.</p>
-      </div>
-      <div class="card">
-        <h3>First time</h3>
-        <p>First time on a boat, first time with a mask. Fine. That is not a problem on this trip.</p>
-      </div>
-      <div class="card">
-        <h3>Snorkellers</h3>
-        <p>The reef is two metres down and it is on every trip, so bring the mask you trust.</p>
-      </div>
+    <div class="story">
+      <p>They book it because of one small fear.</p>
+      <p>That they won’t manage the mask. That the boat will be loud and crowded. That the day will pass in the hotel and they’ll go home with nothing to show for it.</p>
+      <p>We built the day around those three fears. You are taught how to breathe with a mask before you are asked to trust it. Our boat is not a crowd. And there is nothing on board to do except be there.</p>
     </div>
   </div>
 </section>
@@ -341,66 +328,65 @@ footer .fine{font-size:12px;color:var(--cream-45);letter-spacing:.04em}
   <div class="wrap">
     <div class="sec-head">
       <p class="label">Questions</p>
-      <h2>Ask these before you pay.</h2>
-      <p>Straight answers to the questions people ask most. Everything else, the operator answers directly.</p>
+      <h2>Before you come.</h2>
     </div>
 
     <div class="qa">
       <details open>
-        <summary><span class="q">I can’t swim. Can I still come?</span><span class="sign">+</span></summary>
+        <summary><span class="q">I can’t swim well. Can I still come?</span><span class="sign">+</span></summary>
         <div class="a">
-          <p>Yes. The lagoon stop is shallow and calm, and the reef sits two metres down. You can stay on the boat, or get in with a life jacket. No swimming needed.</p>
-          <span class="ru">Да. Лагуна мелкая и спокойная, риф на глубине два метра. Можно остаться на борту или зайти в воду в жилете. Плавать не нужно.</span>
+          <p>Yes. Most people on the boat don’t swim well. You float: the mask does the looking, the fins do the moving, and the Red Sea is salt. Before you get in, we show you how to breathe with the mask on, and you can stay by the ladder as long as you like. Nobody pushes you into the water.</p>
+          <span class="ru">Да. Большинство на борту плавают не очень. Вы держитесь на воде: маска смотрит, ласты двигают, а Красное море солёное. Перед входом в воду мы показываем, как дышать в маске, и вы можете оставаться у трапа сколько хотите. Никто не сталкивает вас в воду.</span>
         </div>
       </details>
     </div>
 
     <div class="qa">
       <details>
-        <summary><span class="q">It’s my first time on a boat.</span><span class="sign">+</span></summary>
+        <summary><span class="q">Will we see dolphins?</span><span class="sign">+</span></summary>
         <div class="a">
-          <p>Most people on board are on their first or second trip. First time? Fine. The crew does this every day.</p>
-          <span class="ru">Первый раз — можно. Команда выходит в море каждый день.</span>
+          <p>Sometimes. A pod of Indo-Pacific bottlenose dolphins lives on the reefs north of Hurghada, and they rest in the quiet lagoons. They are wild, they come and go, and we don’t chase them. When they come to the boat, everything stops. When they don’t, you still had the reef.</p>
+          <span class="ru">Иногда. Стая индо-тихоокеанских афалин живёт на рифах к северу от Хургады и отдыхает в тихих лагунах. Они дикие, приходят и уходят, и мы за ними не гоняемся. Когда они подходят к катеру, всё останавливается. Когда нет, у вас всё равно остаётся риф.</span>
         </div>
       </details>
     </div>
 
     <div class="qa">
       <details>
-        <summary><span class="q">How many people will be on board?</span><span class="sign">+</span></summary>
+        <summary><span class="q">Is it good for children?</span><span class="sign">+</span></summary>
         <div class="a">
-          <p>Ask the operator before you book. Group size changes the day, so get the number in writing rather than assuming it.</p>
-          <span class="ru">Спросите у оператора до бронирования. Размер группы меняет день, поэтому лучше получить точное число.</span>
+          <p>Yes. The lagoon stop is shallow and calm, and that’s where children spend most of the day: in the water, no mask, no waves. Adults take turns on the reef. Tell us the ages when you write, and we plan the day around them.</p>
+          <span class="ru">Да. Остановка в лагуне мелкая и спокойная, и дети проводят там большую часть дня: в воде, без маски, без волн. Взрослые по очереди ходят на риф. Напишите нам возраст, и мы спланируем день вокруг него.</span>
         </div>
       </details>
     </div>
 
     <div class="qa">
       <details>
-        <summary><span class="q">Which boat is it?</span><span class="sign">+</span></summary>
+        <summary><span class="q">What should we bring?</span><span class="sign">+</span></summary>
         <div class="a">
-          <p>Ask for the boat’s name before you pay. Any operator will tell you which boat you are booked on.</p>
-          <span class="ru">Спросите название катера до оплаты. Любой оператор скажет, на какой катер вы забронированы.</span>
+          <p>A warm layer for the ride back, a towel, and a dry bag for the phone. A rash guard if you burn easily: the sun on the water is stronger than on the beach. Everything else you need on the boat, we have.</p>
+          <span class="ru">Тёплую вещь на обратную дорогу, полотенце и сухой мешок для телефона. Рашгард, если быстро обгораете: солнце на воде сильнее, чем на пляже. Всё остальное, что нужно на катере, у нас есть.</span>
         </div>
       </details>
     </div>
 
     <div class="qa">
       <details>
-        <summary><span class="q">What if the wind picks up?</span><span class="sign">+</span></summary>
+        <summary><span class="q">What happens if the weather turns?</span><span class="sign">+</span></summary>
         <div class="a">
-          <p>The wind decides, and the sea decides with it. That is why the day starts early, while the water is still calm, and why the operator confirms the plan with you before you go.</p>
-          <span class="ru">Ветер решает, и море вместе с ним. Поэтому выход утром, пока вода спокойная, и поэтому оператор подтверждает план заранее.</span>
+          <p>Then we don’t go out. The Red Sea decides, not the schedule. If the wind is too strong you hear from us before you leave your hotel, and you can move to another day.</p>
+          <span class="ru">Тогда мы не выходим. Красное море решает, а не расписание. Если ветер слишком сильный, вы узнаёте от нас до того, как выйдете из отеля, и можете перенести день.</span>
         </div>
       </details>
     </div>
 
     <div class="qa">
       <details>
-        <summary><span class="q">How do I book, and what does it cost?</span><span class="sign">+</span></summary>
+        <summary><span class="q">Can we have the boat to ourselves?</span><span class="sign">+</span></summary>
         <div class="a">
-          <p>Message the operator on WhatsApp. They confirm the trip and the current price, and you pay them directly. We don’t book the boat and we don’t take any money.</p>
-          <span class="ru">Напишите оператору в WhatsApp. Он подтверждает поездку и актуальную цену, и вы платите ему напрямую.</span>
+          <p>Yes. Tell us when you write, and we arrange it: the boat, the crew, and the day the way you want it.</p>
+          <span class="ru">Да. Напишите нам, и мы организуем: катер, команда и день так, как вы хотите.</span>
         </div>
       </details>
     </div>
@@ -413,8 +399,10 @@ footer .fine{font-size:12px;color:var(--cream-45);letter-spacing:.04em}
   <div class="inner">
     <h2>One message is all it takes.</h2>
     <span class="ru">Достаточно одного сообщения.</span>
-    <a class="cta" href="[WHATSAPP LINK]">Book on WhatsApp</a>
-    <p class="cta-note">The boat, the crew and the price come from the operator. They confirm your trip and take payment directly. We only show you what the day looks like.</p>
+    <p class="lede" style="max-width:46ch">Write to us on WhatsApp. Tell us your dates, and we’ll tell you everything about the day. If it isn’t right for you, we’ll say so.</p>
+    <div class="actions" style="margin-top:28px">
+      <a class="cta" href="[WHATSAPP LINK]">Book on WhatsApp</a>
+    </div>
   </div>
 </section>
 
