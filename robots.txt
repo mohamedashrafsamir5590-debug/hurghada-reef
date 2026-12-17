@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedashrafsamir5590-debug.github.io/hurghada-reef/sitemap.xml
