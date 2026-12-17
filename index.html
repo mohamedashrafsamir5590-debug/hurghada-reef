@@ -236,7 +236,12 @@ footer .fine{font-size:12px;color:var(--cream-45);letter-spacing:.04em}
 /* ---------- language mode ---------- */
 html[data-lang="ru"] .beat p.en,
 html[data-lang="ru"] .hero .lede,
-html[data-lang="ru"] .qa-inner p{display:none}
+html[data-lang="ru"] .qa-inner p,
+html[data-lang="ru"] .hero-line:not(.ru),
+html[data-lang="ru"] .incl-item p:not(.ru),
+html[data-lang="ru"] .faq-q,
+html[data-lang="ru"] .hero .h-ru,
+html[data-lang="ru"] .close .ru{display:none}
 html[data-lang="ru"] .beat p.ru,
 html[data-lang="ru"] .hero .lede-ru{font-size:16px;line-height:1.7;color:var(--cream-70);max-width:54ch}
 html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream-70)}
@@ -294,7 +299,7 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
 </head>
 <body>
 
-<div class="preview"><span class="short">PREVIEW — placeholders pending confirmation</span><span class="long">PREVIEW — figures are placeholders pending final confirmation</span></div>
+<div class="preview"><span class="short" data-ru="ПРЕДПРОСМОТР — цифры предварительные">PREVIEW — placeholders pending confirmation</span><span class="long" data-ru="ПРЕДПРОСМОТР — цифры предварительные и ждут подтверждения">PREVIEW — figures are placeholders pending final confirmation</span></div>
 
 <nav class="nav" id="nav">
   <img class="logo" src="img/logo-white.png" alt="Hurghada Reef" width="180" height="38">
@@ -303,7 +308,7 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
       <button type="button" data-setlang="en" aria-pressed="true">EN</button>
       <button type="button" data-setlang="ru" aria-pressed="false">RU</button>
     </div>
-    <a class="link" href="#book">Book on WhatsApp</a>
+    <a class="link" href="#book" data-ru="Забронировать в WhatsApp">Book on WhatsApp</a>
   </div>
 </nav>
 
@@ -315,22 +320,22 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
   <div class="inner">
     <div class="hero-grid">
       <div class="hero-text">
-      <div class="kicker"><span class="label">Hurghada · Red Sea</span></div>
-      <h1>One day. The whole sea. Nothing to arrange.</h1>
+      <div class="kicker"><span class="label" data-ru="Хургада · Красное море">Hurghada · Red Sea</span></div>
+      <h1 data-ru="Один день. Всё море. Ничего не нужно организовывать.">One day. The whole sea. Nothing to arrange.</h1>
       <p class="ru h-ru" lang="ru">Один день. Всё море. Ничего не нужно организовывать.</p>
       <p class="lede">Sea trips from Hurghada. You get on the boat, we handle the rest of the day.</p>
       <p class="ru lede-ru" lang="ru">Морские прогулки из Хургады. Вы поднимаетесь на катер, остальное мы берём на себя.</p>
       <p class="hero-line">Free cancellation up to 24 hours · Hotel pickup included</p>
       <p class="hero-line ru" lang="ru">Бесплатная отмена за 24 часа · Трансфер из отеля включён</p>
-      <div class="cta-row"><span class="scroll-cue"><i></i>The day</span></div>
+      <div class="cta-row"><span class="scroll-cue"><i></i><span data-ru="День">The day</span></span></div>
       </div>
       <aside class="price-card reveal">
-        <p class="pc-k">Price</p>
-        <p class="pc-v"><span data-count="25" data-prefix="€">€25</span> <span class="pc-per">per person</span></p><!-- PLACEHOLDER -->
-        <p class="pc-inc">Everything included</p>
-        <ul class="pc-chips"><li>Hotel transfer</li><li>Lunch</li><li>Mask &amp; fins</li><li>Free cancellation 24h</li></ul>
-        <button class="cta" type="button" disabled aria-disabled="true">Book on WhatsApp</button>
-        <span class="cta-note">WhatsApp link coming</span>
+        <p class="pc-k" data-ru="Цена">Price</p>
+        <p class="pc-v"><span data-count="25" data-prefix="€">€25</span> <span class="pc-per" data-ru="с человека">per person</span></p><!-- PLACEHOLDER -->
+        <p class="pc-inc" data-ru="Всё включено">Everything included</p>
+        <ul class="pc-chips"><li data-ru="Трансфер">Hotel transfer</li><li data-ru="Обед">Lunch</li><li data-ru="Маска и ласты">Mask &amp; fins</li><li data-ru="Отмена за 24 ч">Free cancellation 24h</li></ul>
+        <button class="cta" type="button" disabled aria-disabled="true" data-ru="Написать в WhatsApp">Book on WhatsApp</button>
+        <span class="cta-note" data-ru="Ссылка на WhatsApp скоро">WhatsApp link coming</span>
       </aside>
       </div>
     </div>
@@ -342,32 +347,32 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
   <div class="wrap">
     <div class="g12">
       <div class="head">
-        <div class="eyebrow"><span class="label">What’s included</span></div>
-        <h2>Everything below is in the price.</h2>
+        <div class="eyebrow"><span class="label" data-ru="Что входит">What’s included</span></div>
+        <h2 data-ru="Всё перечисленное входит в цену.">Everything below is in the price.</h2>
       </div>
       <div class="incl-grid">
         <div class="incl-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h18M5 16l1.4-4.2A2 2 0 0 1 8.3 10h7.4a2 2 0 0 1 1.9 1.8L19 16M6 16v2M18 16v2"/><circle cx="7.5" cy="18.5" r="1.2"/><circle cx="16.5" cy="18.5" r="1.2"/></svg>
-          <div><h3>Hotel pickup and drop-off</h3><p>We collect you from your hotel and bring you back.</p>
+          <div><h3 data-ru="Трансфер из отеля">Hotel pickup and drop-off</h3><p>We collect you from your hotel and bring you back.</p>
           <span class="ru" lang="ru">Забираем вас из отеля и привозим обратно.</span></div>
         </div>
         <div class="incl-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg>
-          <div><h3>Lunch on board</h3><p>Cooked and served on the boat.</p>
+          <div><h3 data-ru="Обед на борту">Lunch on board</h3><p>Cooked and served on the boat.</p>
           <span class="ru" lang="ru">Готовят и подают на катере.</span></div>
         </div>
         <div class="incl-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13c0-3.3 3.6-6 8-6s8 2.7 8 6-3.6 6-8 6-8-2.7-8-6Z"/><path d="M9 13h6"/></svg>
-          <div><h3>Mask and fins</h3><p>Provided, and fitted to you before you get in.</p>
+          <div><h3 data-ru="Маска и ласты">Mask and fins</h3><p>Provided, and fitted to you before you get in.</p>
           <span class="ru" lang="ru">Выдаём и подгоняем по размеру до входа в воду.</span></div>
         </div>
         <div class="incl-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10l-1 12H8L7 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
-          <div><h3>Drinks on board</h3><p>Water and soft drinks all day.</p>
+          <div><h3 data-ru="Напитки на борту">Drinks on board</h3><p>Water and soft drinks all day.</p>
           <span class="ru" lang="ru">Вода и прохладительные напитки весь день.</span></div>
         </div>
         <div class="incl-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 6.6-7 9-4-2.4-7-5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg>
-          <div><h3>Insurance</h3><p>Covered for the whole trip.</p>
+          <div><h3 data-ru="Страховка">Insurance</h3><p>Covered for the whole trip.</p>
           <span class="ru" lang="ru">Страховка на всю поездку.</span></div>
         </div>
         <div class="incl-item reveal"><svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M10 15l4-4"/></svg>
-          <div><h3>Free cancellation</h3><p>Up to 24 hours before, no charge.</p>
+          <div><h3 data-ru="Бесплатная отмена">Free cancellation</h3><p>Up to 24 hours before, no charge.</p>
           <span class="ru" lang="ru">До 24 часов до выхода, без оплаты.</span></div>
         </div>
       </div>
@@ -378,11 +383,11 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
 <section class="numbers" id="numbers">
   <div class="wrap">
     <div class="g12">
-      <div class="num lead"><span class="k">Price</span><span class="v"><span data-count="25" data-prefix="€">€25</span> per person</span><!-- PLACEHOLDER --></div>
-      <div class="num"><span class="k">Time</span><span class="v">08:00 – 16:00</span><!-- PLACEHOLDER --></div>
-      <div class="num"><span class="k">Duration</span><span class="v"><span data-count="8">8</span> hours</span><!-- PLACEHOLDER --></div>
-      <div class="num"><span class="k">Guests</span><span class="v">up to <span data-count="12">12</span></span><!-- PLACEHOLDER --></div>
-      <div class="num"><span class="k">Departs</span><span class="v">Hurghada Marina</span><!-- PLACEHOLDER --></div>
+      <div class="num lead"><span class="k" data-ru="Цена">Price</span><span class="v"><span data-count="25" data-prefix="€">€25</span> <span data-ru="с человека">per person</span></span><!-- PLACEHOLDER --></div>
+      <div class="num"><span class="k" data-ru="Время">Time</span><span class="v">08:00 – 16:00</span><!-- PLACEHOLDER --></div>
+      <div class="num"><span class="k" data-ru="Длительность">Duration</span><span class="v"><span data-count="8">8</span> <span data-ru="часов">hours</span></span><!-- PLACEHOLDER --></div>
+      <div class="num"><span class="k" data-ru="Гости">Guests</span><span class="v"><span data-ru="до">up to</span> <span data-count="12">12</span></span><!-- PLACEHOLDER --></div>
+      <div class="num"><span class="k" data-ru="Отправление">Departs</span><span class="v" data-ru="Марина Хургады">Hurghada Marina</span><!-- PLACEHOLDER --></div>
     </div>
   </div>
 </section>
@@ -391,8 +396,8 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
   <div class="wrap">
     <div class="g12">
       <div class="head">
-        <div class="eyebrow"><span class="label">What happens</span></div>
-        <h2>What your day looks like.</h2>
+        <div class="eyebrow"><span class="label" data-ru="Что происходит">What happens</span></div>
+        <h2 data-ru="Как выглядит ваш день.">What your day looks like.</h2>
       </div>
     </div>
 
@@ -436,15 +441,15 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
   <div class="wrap">
     <div class="g12">
       <div class="head">
-        <div class="eyebrow"><span class="label">The water</span></div>
-        <h2>Four frames from the same day.</h2>
+        <div class="eyebrow"><span class="label" data-ru="Вода">The water</span></div>
+        <h2 data-ru="Четыре кадра одного дня.">Four frames from the same day.</h2>
       </div>
     </div>
     <div class="figs">
-      <figure class="fig f1" data-parallax="0.06"><img src="img/water-5-1000.webp" srcset="img/water-5-640.webp 640w, img/water-5-1000.webp 1000w, img/water-5-1400.webp 1500w" sizes="(max-width:900px) 92vw, 56vw" alt="A boat seen from the air with swimmers in the water beside it" width="1000" height="563" loading="lazy" decoding="async"><figcaption>The stop</figcaption></figure>
-      <figure class="fig f2" data-parallax="0.12"><img src="img/water-2-1000.webp" srcset="img/water-2-640.webp 640w, img/water-2-1000.webp 1000w, img/water-2-1400.webp 1500w" sizes="(max-width:900px) 92vw, 30vw" alt="Coral wall with orange fish and a school of small fish above it" width="1000" height="1250" loading="lazy" decoding="async"><figcaption>Two metres down</figcaption></figure>
-      <figure class="fig f3" data-parallax="0.14"><img src="img/water-4-1000.webp" srcset="img/water-4-640.webp 640w, img/water-4-1000.webp 1000w, img/water-4-1400.webp 1500w" sizes="(max-width:900px) 92vw, 30vw" alt="Clear turquoise water over pale sand" width="1000" height="667" loading="lazy" decoding="async"><figcaption>The lagoon</figcaption></figure>
-      <figure class="fig f4" data-parallax="0.08"><img src="img/water-6-1000.webp" srcset="img/water-6-640.webp 640w, img/water-6-1000.webp 1000w, img/water-6-1400.webp 1500w" sizes="(max-width:900px) 92vw, 56vw" alt="A single boat on a wide open blue sea" width="1000" height="1333" loading="lazy" decoding="async"><figcaption>The open water</figcaption></figure>
+      <figure class="fig f1" data-parallax="0.06"><img src="img/water-5-1000.webp" srcset="img/water-5-640.webp 640w, img/water-5-1000.webp 1000w, img/water-5-1400.webp 1500w" sizes="(max-width:900px) 92vw, 56vw" alt="A boat seen from the air with swimmers in the water beside it" width="1000" height="563" loading="lazy" decoding="async"><figcaption data-ru="Остановка">The stop</figcaption></figure>
+      <figure class="fig f2" data-parallax="0.12"><img src="img/water-2-1000.webp" srcset="img/water-2-640.webp 640w, img/water-2-1000.webp 1000w, img/water-2-1400.webp 1500w" sizes="(max-width:900px) 92vw, 30vw" alt="Coral wall with orange fish and a school of small fish above it" width="1000" height="1250" loading="lazy" decoding="async"><figcaption data-ru="Два метра вниз">Two metres down</figcaption></figure>
+      <figure class="fig f3" data-parallax="0.14"><img src="img/water-4-1000.webp" srcset="img/water-4-640.webp 640w, img/water-4-1000.webp 1000w, img/water-4-1400.webp 1500w" sizes="(max-width:900px) 92vw, 30vw" alt="Clear turquoise water over pale sand" width="1000" height="667" loading="lazy" decoding="async"><figcaption data-ru="Лагуна">The lagoon</figcaption></figure>
+      <figure class="fig f4" data-parallax="0.08"><img src="img/water-6-1000.webp" srcset="img/water-6-640.webp 640w, img/water-6-1000.webp 1000w, img/water-6-1400.webp 1500w" sizes="(max-width:900px) 92vw, 56vw" alt="A single boat on a wide open blue sea" width="1000" height="1333" loading="lazy" decoding="async"><figcaption data-ru="Открытая вода">The open water</figcaption></figure>
     </div>
   </div>
 </section>
@@ -452,12 +457,12 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
 <section class="sec why" id="why">
   <div class="wrap">
     <div class="g12">
-      <div class="eyebrow" style="grid-column:1/13"><span class="label">Why people book</span></div>
-      <h2>Most people don’t book a sea trip because they’re adventurous.</h2>
+      <div class="eyebrow" style="grid-column:1/13"><span class="label" data-ru="Почему бронируют">Why people book</span></div>
+      <h2 data-ru="Люди бронируют морскую прогулку не из-за любви к приключениям.">Most people don’t book a sea trip because they’re adventurous.</h2>
       <div class="body">
-        <p class="reveal">They book it because of one small fear.</p>
-        <p class="reveal">That they won’t manage the mask. That the boat will be loud and crowded. That the day will pass in the hotel and they’ll go home with nothing to show for it.</p>
-        <p class="reveal">We built the day around those three fears. You are taught how to breathe with a mask before you are asked to trust it. Our boat is not a crowd. And there is nothing on board to do except be there.</p>
+        <p class="reveal" data-ru="Они бронируют её из-за одного маленького страха.">They book it because of one small fear.</p>
+        <p class="reveal" data-ru="Что не справятся с маской. Что на катере будет шумно и тесно. Что день пройдёт в отеле, и домой они вернутся без единого воспоминания.">That they won’t manage the mask. That the boat will be loud and crowded. That the day will pass in the hotel and they’ll go home with nothing to show for it.</p>
+        <p class="reveal" data-ru="Мы построили день вокруг этих трёх страхов. Сначала вас учат дышать в маске, и только потом просят ей доверять. Наш катер — это не толпа. И на борту нечего делать, кроме как быть здесь.">We built the day around those three fears. You are taught how to breathe with a mask before you are asked to trust it. Our boat is not a crowd. And there is nothing on board to do except be there.</p>
       </div>
     </div>
   </div>
@@ -467,53 +472,53 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
   <div class="wrap">
     <div class="g12">
       <div class="head">
-        <div class="eyebrow"><span class="label">Questions</span></div>
-        <h2>Before you come.</h2>
+        <div class="eyebrow"><span class="label" data-ru="Вопросы">Questions</span></div>
+        <h2 data-ru="Перед поездкой.">Before you come.</h2>
         <div class="faq-aside">
           <p class="faq-q">Still unsure? Ask us anything before you book.</p>
           <p class="ru" lang="ru">Всё ещё сомневаетесь? Спросите нас о чём угодно до бронирования.</p>
           <button class="cta ghost" type="button" disabled aria-disabled="true">Book on WhatsApp</button>
-          <span class="cta-note">WhatsApp link coming</span>
+          <span class="cta-note" data-ru="Ссылка на WhatsApp скоро">WhatsApp link coming</span>
         </div>
       </div>
       <div class="list">
         <div class="qa">
-          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa1"><span class="q">I can’t swim well. Can I still come?</span><span class="sign">+</span></button></h3>
+          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa1"><span class="q" data-ru="Я плохо плаваю. Можно со мной?">I can’t swim well. Can I still come?</span><span class="sign">+</span></button></h3>
           <div class="qa-body" id="qa1"><div class="qa-inner">
             <p>Yes. Most people on the boat don’t swim well. You float: the mask does the looking, the fins do the moving, and the Red Sea is salt. Before you get in, we show you how to breathe with the mask on, and you can stay by the ladder as long as you like. Nobody pushes you into the water.</p>
             <span class="ru" lang="ru">Да. Большинство на борту плавают не очень. Вы держитесь на воде: маска смотрит, ласты двигают, а Красное море солёное. Перед входом в воду мы показываем, как дышать в маске, и вы можете оставаться у трапа сколько хотите. Никто не сталкивает вас в воду.</span>
           </div></div>
         </div>
         <div class="qa">
-          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa2"><span class="q">Will we see dolphins?</span><span class="sign">+</span></button></h3>
+          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa2"><span class="q" data-ru="Мы увидим дельфинов?">Will we see dolphins?</span><span class="sign">+</span></button></h3>
           <div class="qa-body" id="qa2"><div class="qa-inner">
             <p>Sometimes. A pod of Indo-Pacific bottlenose dolphins lives on the reefs north of Hurghada, and they rest in the quiet lagoons. They are wild, they come and go, and we don’t chase them. When they come to the boat, everything stops. When they don’t, you still had the reef.</p>
             <span class="ru" lang="ru">Иногда. Стая индо-тихоокеанских афалин живёт на рифах к северу от Хургады и отдыхает в тихих лагунах. Они дикие, приходят и уходят, и мы за ними не гоняемся. Когда они подходят к катеру, всё останавливается. Когда нет, у вас всё равно остаётся риф.</span>
           </div></div>
         </div>
         <div class="qa">
-          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa3"><span class="q">Is it good for children?</span><span class="sign">+</span></button></h3>
+          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa3"><span class="q" data-ru="Подходит ли для детей?">Is it good for children?</span><span class="sign">+</span></button></h3>
           <div class="qa-body" id="qa3"><div class="qa-inner">
             <p>Yes. The lagoon stop is shallow and calm, and that’s where children spend most of the day: in the water, no mask, no waves. Adults take turns on the reef. Tell us the ages when you write, and we plan the day around them.</p>
             <span class="ru" lang="ru">Да. Остановка в лагуне мелкая и спокойная, и дети проводят там большую часть дня: в воде, без маски, без волн. Взрослые по очереди ходят на риф. Напишите нам возраст, и мы спланируем день вокруг него.</span>
           </div></div>
         </div>
         <div class="qa">
-          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa4"><span class="q">What should we bring?</span><span class="sign">+</span></button></h3>
+          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa4"><span class="q" data-ru="Что взять с собой?">What should we bring?</span><span class="sign">+</span></button></h3>
           <div class="qa-body" id="qa4"><div class="qa-inner">
             <p>A warm layer for the ride back, a towel, and a dry bag for the phone. A rash guard if you burn easily: the sun on the water is stronger than on the beach. Everything else you need on the boat, we have.</p>
             <span class="ru" lang="ru">Тёплую вещь на обратную дорогу, полотенце и сухой мешок для телефона. Рашгард, если быстро обгораете: солнце на воде сильнее, чем на пляже. Всё остальное, что нужно на катере, у нас есть.</span>
           </div></div>
         </div>
         <div class="qa">
-          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa5"><span class="q">What happens if the weather turns?</span><span class="sign">+</span></button></h3>
+          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa5"><span class="q" data-ru="Что если погода испортится?">What happens if the weather turns?</span><span class="sign">+</span></button></h3>
           <div class="qa-body" id="qa5"><div class="qa-inner">
             <p>Then we don’t go out. The Red Sea decides, not the schedule. If the wind is too strong you hear from us before you leave your hotel, and you can move to another day.</p>
             <span class="ru" lang="ru">Тогда мы не выходим. Красное море решает, а не расписание. Если ветер слишком сильный, вы узнаёте от нас до того, как выйдете из отеля, и можете перенести день.</span>
           </div></div>
         </div>
         <div class="qa">
-          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa6"><span class="q">Can we have the boat to ourselves?</span><span class="sign">+</span></button></h3>
+          <h3><button class="qa-btn" aria-expanded="false" aria-controls="qa6"><span class="q" data-ru="Можно взять катер целиком?">Can we have the boat to ourselves?</span><span class="sign">+</span></button></h3>
           <div class="qa-body" id="qa6"><div class="qa-inner">
             <p>Yes. Tell us when you write, and we arrange it: the boat, the crew, and the day the way you want it.</p>
             <span class="ru" lang="ru">Да. Напишите нам, и мы организуем: катер, команда и день так, как вы хотите.</span>
@@ -529,12 +534,12 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
   <div class="veil"></div>
   <div class="inner">
     <div class="g12">
-      <h2>One message is all it takes.</h2>
+      <h2 data-ru="Достаточно одного сообщения.">One message is all it takes.</h2>
       <span class="ru" lang="ru">Достаточно одного сообщения.</span>
-      <p class="lede">Write to us on WhatsApp. Tell us your dates, and we’ll tell you everything about the day. If it isn’t right for you, we’ll say so.</p>
+      <p class="lede" data-ru="Напишите нам в WhatsApp. Скажите ваши даты, и мы расскажем всё о дне. Если он вам не подойдёт, мы так и скажем.">Write to us on WhatsApp. Tell us your dates, and we’ll tell you everything about the day. If it isn’t right for you, we’ll say so.</p>
       <div class="cta-row">
-        <button class="cta" type="button" disabled aria-disabled="true">Book on WhatsApp</button>
-        <span class="cta-note">WhatsApp link coming</span>
+        <button class="cta" type="button" disabled aria-disabled="true" data-ru="Написать в WhatsApp">Book on WhatsApp</button>
+        <span class="cta-note" data-ru="Ссылка на WhatsApp скоро">WhatsApp link coming</span>
       </div>
     </div>
   </div>
@@ -545,7 +550,7 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
 <footer>
   <div class="wrap row">
     <img class="logo" src="img/logo-white.png" alt="Hurghada Reef" width="180" height="38">
-    <p class="fine">Hurghada, Red Sea, Egypt &nbsp;·&nbsp; Photography and film: Pexels</p>
+    <p class="fine" data-ru="Хургада, Красное море, Египет &nbsp;·&nbsp; Фото и видео: Pexels">Hurghada, Red Sea, Egypt &nbsp;·&nbsp; Photography and film: Pexels</p>
   </div>
 </footer>
 
@@ -571,9 +576,16 @@ html[data-lang="ru"] .qa-inner .ru{margin-top:0;font-size:15px;color:var(--cream
 
   /* language */
   var btns = [].slice.call(document.querySelectorAll('[data-setlang]'));
+  function applyLang(l){
+    [].slice.call(document.querySelectorAll('[data-ru]')).forEach(function(el){
+      if (!el.dataset.en) el.dataset.en = el.textContent;
+      el.textContent = (l === 'ru') ? el.dataset.ru : el.dataset.en;
+    });
+  }
   function setLang(l){
     root.setAttribute('data-lang', l);
     root.setAttribute('lang', l === 'ru' ? 'ru' : 'en');
+    applyLang(l);
     btns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-setlang') === l)); });
     try { localStorage.setItem('hr-lang', l); } catch(e){}
   }
