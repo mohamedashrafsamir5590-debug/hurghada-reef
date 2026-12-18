@@ -1,3 +1,5 @@
+ARCHIVED — superseded 2026-12-18. This page is not the current product.
+
 # Hurghada Reef — landing page
 
 A one-page site for a Red Sea day trip: reef, lagoon, beach and dolphins on one boat, in one day.
